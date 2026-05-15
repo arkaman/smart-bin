@@ -48,7 +48,6 @@ smart-bin/
 │   └── trash_bin.ino
 │
 ├── .gitignore
-├── LICENSE
 └── README.md
 ```
 
